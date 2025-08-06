@@ -1,0 +1,140 @@
+
+.ticket-container {
+  display: flex;
+  justify-content: center;
+  padding: 40px 20px;
+  background-color: #ffffff;
+}
+
+.ticket-box1 {
+  width: 100%;
+  max-width: 600px;
+  border: 1px solid #e0e0e0;
+  padding: 20px 0px 0px 0px;
+  text-align: center;
+  background-color: #fff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.04);
+}
+
+.qr-box {
+  margin-bottom: 20px;
+}
+
+.qr-image {
+  width: 250px;
+  height: 250px;
+  object-fit: contain;
+}
+
+.ticket-content {
+  border-top: 1px dashed #ccc;
+  margin-top: 12px;
+  padding-top: 16px;
+  text-align: start;
+
+}
+
+.entry-text {
+  font-size: 12px;
+  font-weight: 600;
+  color: #888;
+  margin-bottom: 10px;
+  text-transform: uppercase;
+
+}
+
+.ticket-title {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 5px 0;
+  color: #000;
+}
+
+.ticket-subtitle {
+  font-size: 16px;
+  font-weight: 500;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.ticket-name{
+  font-size: 18px;
+  color: #555;
+  font-weight: 500;
+  margin: 9px 0;
+}
+.ticket-vehicle {
+  font-size: 22px;
+  color: #000;
+  font-weight: 700;
+  margin: 9px 0;
+}
+
+.ticket-actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  padding: 10px;
+  margin: 20px 0 20px;
+  padding: 10px 0px 20px 0px;
+  border-bottom: 1px solid #ccc;
+}
+.btns-icons-note{
+  background-color: #eafff0;
+  padding: 15px;
+}
+.ticket-btn {
+  padding: 12px 45px;
+  background-color: #ffffff;
+  border: 1px solid #ccc;
+  cursor: pointer;
+  font-weight: 600;
+  font-size: 16px;
+}
+
+.ticket-btn:hover {
+  background-color: #f3f3f3;
+}
+
+.ticket-share {
+  font-size: 20px;
+  color: #444;
+  margin-bottom: 12px;
+}
+
+.ticket-share i {
+  margin: 0 10px;
+  cursor: pointer;
+  background-color: #86e05b;
+  padding: 10px;
+  border-radius: 5px;
+  color: #000;
+  font-weight: bold;
+}
+
+.ticket-note {
+  font-size: 18px;
+  color: #666;
+  font-weight: 500;
+  line-height: 20px;
+}
+
+@media screen and (max-width: 480px) {
+  .ticket-box1 {
+    padding: 16px;
+  }
+
+  .qr-image {
+    width: 140px;
+    height: 140px;
+  }
+
+  .ticket-btn {
+    padding: 6px 14px;
+    font-size: 12px;
+  }
+
+  .ticket-note {
+    font-size: 11px;
+  }
+}
